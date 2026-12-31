@@ -7,4 +7,5 @@ hello, i'm rajarshi — b.tech cse '27 in visakhapatnam, india. i build practica
 - *cloud & tools* — google cloud, git/github, gitlab ci, linux
 
 *elsewhere*
+
 [[mailto:itsmeerajarshi@gmail.com][email]] · [[https://linkedin.com/in/itsrajarshi][linkedin]] · [[https://github.com/itsrajarshi][github]] · [[https://youtube.com/@Rajority][youtube]]
