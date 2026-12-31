@@ -1,0 +1,10 @@
+hello, i'm rajarshi — b.tech cse '27 in visakhapatnam, india. i build practical ai and full-stack systems, with a focus on rag, nlp, and autonomous agents. google cloud arcade legend, open to internships.
+
+*what i work with*
+- *languages* — python, javascript/typescript, c/c++, kotlin
+- *ai & data* — pytorch, tensorflow, pandas, numpy, rag, nlp
+- *web & backend* — react, angular, node.js, next.js, postgresql, mongodb, supabase, rabbitmq
+- *cloud & tools* — google cloud, git/github, gitlab ci, linux
+
+*elsewhere*
+[[mailto:itsmeerajarshi@gmail.com][email]] · [[https://linkedin.com/in/itsrajarshi][linkedin]] · [[https://github.com/itsrajarshi][github]] · [[https://youtube.com/@Rajority][youtube]]
